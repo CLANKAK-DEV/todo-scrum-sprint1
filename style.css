@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+.app {
+  max-width: 480px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 { margin-top: 0; text-align: center; }
+
+.task-form { display: flex; gap: 8px; }
+
+.task-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2b6cb0;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover { background: #1f4f85; }
+
+.error { color: #c53030; margin: 8px 0 0; }
+.empty { text-align: center; color: #6b7280; }
+
+.task-list { list-style: none; padding: 0; margin: 16px 0 0; }
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.task span { flex: 1; }
+.task.done span { text-decoration: line-through; color: #9ca3af; }
+
+.delete-btn { background: #e53e3e; padding: 6px 10px; }
+.delete-btn:hover { background: #c53030; }

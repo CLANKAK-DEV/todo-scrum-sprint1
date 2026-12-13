@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List - Sprint 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Ma To-Do List</h1>
+
+    <!-- US-01 : ajouter une tâche -->
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="Nouvelle tâche..." autocomplete="off">
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="error" class="error" hidden>Le titre ne peut pas être vide.</p>
+
+    <!-- US-02 : afficher la liste -->
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty" class="empty">Aucune tâche</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
